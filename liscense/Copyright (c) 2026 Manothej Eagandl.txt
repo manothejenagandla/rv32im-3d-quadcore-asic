@@ -1,0 +1,19 @@
+Copyright (c) 2026 Manothej Eagandla
+
+All Rights Reserved.
+
+This software and its associated source code are
+the exclusive intellectual property of the copyright
+holder.
+
+No permission is granted to any person to:
+- Copy or reproduce this software.
+- Modify or create derivative works.
+- Redistribute or republish this software.
+- Use this software commercially.
+- Incorporate this software into other projects.
+
+Viewing the source code on GitHub does not grant
+any rights to use, modify, or distribute it.
+
+Any unauthorized use is prohibited.

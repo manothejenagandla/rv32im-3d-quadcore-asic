@@ -1,0 +1,21 @@
+# Yosys elaboration & synthesis sanity check (reduced SRAM params for fast check)
+read_verilog -sv rtl/common/soc_pkg.sv
+read_verilog -sv rtl/common/sram_macro_1rw.sv
+read_verilog -sv rtl/core/rv32im_regfile.sv
+read_verilog -sv rtl/core/rv32im_alu.sv
+read_verilog -sv rtl/core/rv32im_muldiv.sv
+read_verilog -sv rtl/core/rv32im_csr.sv
+read_verilog -sv rtl/core/rv32im_core.sv
+read_verilog -sv rtl/cache/l1i_cache.sv
+read_verilog -sv rtl/cache/l1d_cache.sv
+read_verilog -sv rtl/cache/l2_shared_cache.sv
+read_verilog -sv rtl/chiplet/d2d_tsv_link.sv
+read_verilog -sv rtl/chiplet/core_chiplet.sv
+read_verilog -sv rtl/chiplet/core_stack_pair.sv
+read_verilog -sv rtl/interconnect/d2d_noc_router.sv
+read_verilog -sv rtl/top/asic_3d_quadcore_top.sv
+
+chparam -set L1I_BYTES 512 -set L1D_BYTES 512 -set L2_BYTES 2048 asic_3d_quadcore_top
+hierarchy -check -top asic_3d_quadcore_top
+proc; opt; check -assert
+stat

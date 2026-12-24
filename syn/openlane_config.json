@@ -1,0 +1,32 @@
+{
+  "DESIGN_NAME": "asic_3d_quadcore_top",
+  "VERILOG_FILES": [
+    "dir::../rtl/common/soc_pkg.sv",
+    "dir::../rtl/common/sram_macro_1rw.sv",
+    "dir::../rtl/core/rv32im_regfile.sv",
+    "dir::../rtl/core/rv32im_alu.sv",
+    "dir::../rtl/core/rv32im_muldiv.sv",
+    "dir::../rtl/core/rv32im_csr.sv",
+    "dir::../rtl/core/rv32im_core.sv",
+    "dir::../rtl/cache/l1i_cache.sv",
+    "dir::../rtl/cache/l1d_cache.sv",
+    "dir::../rtl/cache/l2_shared_cache.sv",
+    "dir::../rtl/chiplet/d2d_tsv_link.sv",
+    "dir::../rtl/chiplet/core_chiplet.sv",
+    "dir::../rtl/chiplet/core_stack_pair.sv",
+    "dir::../rtl/interconnect/d2d_noc_router.sv",
+    "dir::../rtl/top/asic_3d_quadcore_top.sv"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10.0,
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "FP_SIZING": "relative",
+  "FP_CORE_UTIL": 40,
+  "SYNTH_PARAMS": [
+    "L1I_BYTES=8192",
+    "L1D_BYTES=8192",
+    "L2_BYTES=131072"
+  ],
+  "SDC_FILE": "dir::constraints.sdc"
+}
